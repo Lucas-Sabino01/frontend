@@ -1,0 +1,3 @@
+cd "c:\Users\lucas\Documents\LiftCore - FrontEnd\frontend"
+docker build -t liftcore-frontend .
+docker run -d -p 80:80 -p 3000:80 --name liftcore-frontend-app liftcore-frontend
